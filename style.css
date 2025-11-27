@@ -1,0 +1,162 @@
+/* DOSYA: style.css */
+:root {
+    --primary-color: #463e66;    
+    --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --text-dark: #212529;       
+    --text-light: #ffffff;
+    --success: #00b894;
+    --error: #d63031;
+}
+
+* {
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+body {
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg-gradient);
+    color: var(--text-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-container {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+}
+
+.site-logo {
+    height: 120px; 
+    width: auto;
+}
+
+.sinav-kutusu {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 600px;
+    max-width: 90%;
+    position: relative;
+}
+
+h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.aciklama {
+    text-align: center;
+    color: #636e72;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.form-input {
+    width: 100%;
+    padding: 16px;
+    font-size: 1.1rem;
+    border: 2px solid #dfe6e9;
+    border-radius: 12px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+    background-color: #fdfdfd;
+}
+
+.form-input:focus {
+    border-color: #a098d8;
+    outline: none;
+}
+
+.custom-btn {
+    background-color: #a098d8; 
+    color: var(--text-dark);
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.custom-btn:hover {
+    background-color: #8e84c9;
+    transform: translateY(-2px);
+}
+
+.btn-center-container {
+    text-align: center;
+    width: 100%;
+}
+
+#zamanlayici {
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 30px;
+    background: #fab1a0;
+    padding: 10px;
+    border-radius: 10px;
+    color: #d63031;
+}
+
+#soru-metni, #soru-baslik {
+    text-align: left;
+    font-size: 1.3rem;
+    line-height: 1.6;
+    color: var(--text-dark);
+    margin-bottom: 30px;
+}
+
+#secenekler-kutusu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.secenek-btn {
+    padding: 18px;
+    font-size: 1.05rem;
+    border: 2px solid #dfe6e9;
+    border-radius: 12px;
+    background: white;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s;
+    color: var(--text-dark);
+}
+
+.secenek-btn:hover {
+    background-color: #f6f5fa;
+    border-color: #a098d8;
+}
+
+.secenek-btn.selected {
+    background-color: #d1fae5;
+    border-color: #00b894;
+    color: #006266;
+    font-weight: bold;
+}
